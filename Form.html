@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form</title>
+</head>
+<body>
+    <h1>Đăng ký</h1>
+ 
+    <form action="http://www.mysever1.com" method="get">
+
+    <label for="username">username</label>
+    <input type="text" name="username" id="username" placeholder=""/> 
+    <br/>
+    <label for="password">password</label>   
+    <input type="text" name="pass" id="password"/>
+    <br>
+    <!-- radio button -->
+    <label>Gender:</label>
+    <br>
+    <label for="male">Male</label>
+    <input type="radio" name="Gender" value="male">
+    <label for="female">Female</label>
+    <input type="radio" name="Gender" value="female">
+    <br>
+    <!-- checkbox -->
+    <label>Hobby:</label>
+    <label for="book">Book</label>
+    <input type="checkbox" name="Hooby" value="book">
+    <label for="travel">Travel</label>
+    <input type="checkbox" name="Hobby" value="travel">
+    <br>
+    <!-- select & option -->
+    <label >興味</label>
+   <select name="興味" id="">
+    <option value="1">読書</option>
+    <option value="2">アニメ</option>
+    <option value="3">スポーツ</option>
+    </select>
+    <br>
+    <button>Send</button>
+    </form>
+</body>
+</html>
